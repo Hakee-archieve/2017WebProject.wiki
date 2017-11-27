@@ -1,7 +1,7 @@
 # table name
 ### user
 ### chatroom
-### match
+### matching
 ### category
 ### restaurant
 ### foodmenu
@@ -20,9 +20,9 @@
 * match_id
 * content (보류)
 * foreign key ('user_id') references user(email)
-* foreign key ('match_id') references match(id)
+* foreign key ('match_id') references matching(id)
   
-### match
+### matching
 * id int auto_increment primary key
 * timeslot date 
 * max_people int
