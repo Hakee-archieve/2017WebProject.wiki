@@ -16,21 +16,21 @@
 * recommend (보류)
   
 ### chatroom
-* user_id not null
-* match_id not null
+* user_id
+* match_id
 * content (보류)
 * foreign key ('user_id') references user(email)
 * foreign key ('match_id') references match(id)
+  
 ### match
 * id int auto_increment primary key
-* timeslot date
+* timeslot date 
 * max_people int
 * create_time date not null
 * create_user not null
 * memo varchar(50)
 * category_id
 * foreign key ('category_id') references category(id)
-
 
 ### category
 * id primary key
@@ -41,7 +41,7 @@
 ### restaurant
 * id primary key
 * location(보류)
-* name varchar(50)
+* name varchar(50) not null
 * business_hour varchar(50)
 * score float(2, 1)
 
@@ -54,12 +54,13 @@
 ### checkyet
 * id primary key
 * user_id
-* create_time date
+* create_time date not null
 * recommend (보류)
-* restaurant_name varchar(50)
+* restaurant_name varchar(50) not null
 * food_category varchar(10) not null
 * location (보류)
 * menu varchar(20)
 * cost int
 * business_hour varchar(50)
 * foreign key ('user_id') references user('email')
+
