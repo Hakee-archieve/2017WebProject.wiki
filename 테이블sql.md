@@ -9,9 +9,9 @@
   
 # attribute  
 ### user
-* email varchar(50) primary key
+* email varchar(30) primary key
 * pw varchar(20) not null
-* nick varchar(10) not null
+* nick varchar(10) not null unique
 * score float(2,1)
 * recommend (보류)
   
@@ -19,15 +19,18 @@
 * user_id not null
 * match_id not null
 * content (보류)
-  
+* foreign key ('user_id') references user(email)
+* foreign key ('match_id') references match(id)
 ### match
 * id int auto_increment primary key
-* timeslot 
-* max_people
-* create_time
-* create_user
-* memo
+* timeslot date
+* max_people int
+* create_time date not null
+* create_user not null
+* memo varchar(50)
 * category_id
+* foreign key ('category_id') references category(id)
+
 
 ### category
 * id
