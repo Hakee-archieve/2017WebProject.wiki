@@ -34,14 +34,14 @@
 
 ### category
 * id primary key
-* food_category varchar(10) not null
+* food_category varchar(10) not null unique
 * restaurant_id
 * foreign key ('restaurant_id') references restaurant(id)
 
 ### restaurant
 * id primary key
 * location(보류)
-* name varchar(50) not null
+* name varchar(50) not null unique
 * business_hour varchar(50)
 * score float(2, 1)
 
@@ -56,8 +56,8 @@
 * user_id
 * create_time date not null
 * recommend (보류)
-* restaurant_name varchar(50) not null
-* food_category varchar(10) not null
+* restaurant_name varchar(50) not null unique
+* food_category varchar(10) not null unique
 * location (보류)
 * menu varchar(20)
 * cost int
