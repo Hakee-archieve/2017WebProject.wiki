@@ -33,13 +33,13 @@
 * foreign key ('category_id') references category(id)
 
 ### category
-* id primary key
+* id int auto_increment primary key
 * food_category varchar(10) not null unique
 * restaurant_id
 * foreign key ('restaurant_id') references restaurant(id)
 
 ### restaurant
-* id primary key
+* id int auto_increment primary key
 * location(보류)
 * name varchar(50) not null unique
 * business_hour varchar(50)
@@ -52,7 +52,7 @@
 * foreign key ('restaurant_id') references restaurant('id')
 
 ### checkyet
-* id primary key
+* id int auto_increment primary key
 * user_id
 * create_time date not null
 * recommend (보류)
