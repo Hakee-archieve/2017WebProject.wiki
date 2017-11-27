@@ -33,30 +33,33 @@
 
 
 ### category
-* id
-* food_category
+* id primary key
+* food_category varchar(10) not null
 * restaurant_id
+* foreign key ('restaurant_id') references restaurant(id)
 
 ### restaurant
-* id
-* location
-* name
-* business_hour
-* score
+* id primary key
+* location(보류)
+* name varchar(50)
+* business_hour varchar(50)
+* score float(2, 1)
 
 ### foodmenu
 * restaurant_id
-* menu
-* cost
+* menu varchar(20)
+* cost int
+* foreign key ('restaurant_id') references restaurant('id')
 
 ### checkyet
-* id
+* id primary key
 * user_id
-* create_time
-* recommend
-* restaurant_name
-* food_category
-* location
-* menu
-* cost
-* business_hour
+* create_time date
+* recommend (보류)
+* restaurant_name varchar(50)
+* food_category varchar(10) not null
+* location (보류)
+* menu varchar(20)
+* cost int
+* business_hour varchar(50)
+* foreign key ('user_id') references user('email')
