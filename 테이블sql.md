@@ -10,19 +10,19 @@
 # attribute  
 ### user
 * email varchar(50) primary key
-* pw varchar(20)
-* nick varchar(10)
+* pw varchar(20) not null
+* nick varchar(10) not null
 * score float(2,1)
-* recommend
+* recommend (보류)
   
 ### chatroom
-* user_id
-* match_id
-* content
+* user_id not null
+* match_id not null
+* content (보류)
   
 ### match
-* id
-* timeslot
+* id int auto_increment primary key
+* timeslot 
 * max_people
 * create_time
 * create_user
