@@ -35,8 +35,6 @@
 ### category
 * id int auto_increment primary key
 * food_category varchar(10) not null unique
-* restaurant_id
-* foreign key ('restaurant_id') references restaurant(id)
 
 ### restaurant
 * id int auto_increment primary key
@@ -44,6 +42,8 @@
 * name varchar(50) not null unique
 * business_hour varchar(50)
 * score float(2, 1)
+* category_id int
+* foreign key ('category_id') references category(id)
 
 ### foodmenu
 * restaurant_id
